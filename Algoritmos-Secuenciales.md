@@ -4,3 +4,6 @@
 Es aquella en la que una acción (instrucción) sigue a la otra en el orden en el que están escritas. Su representación y el diagrama de flujo se muestra en la Figura 5.3. Los Algoritmos 5.1 y 5.2 son ejemplos de algoritmos secuenciales.
 
 ![image](https://github.com/stiven1012/Media-T-cnica1/assets/101752284/f41ff1ce-ab4d-4f18-8165-c4f092b2cad6)
+
+![image](https://github.com/stiven1012/Media-T-cnica1/assets/101752284/219bd999-0959-482c-90b7-d3ce9ff1d4e2)
+
