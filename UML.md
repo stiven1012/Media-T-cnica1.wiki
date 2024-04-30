@@ -1,0 +1,1 @@
+![image](https://github.com/stiven1012/Media-T-cnica1/assets/101752284/239aadc7-9e6e-48b3-91af-18be7e2fc7f4)
