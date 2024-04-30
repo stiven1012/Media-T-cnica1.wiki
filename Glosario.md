@@ -1,0 +1,1 @@
+Un glosario se asemeja, básicamente, a un diccionario en cuanto a su estructura concepto- definición. Es decir, busca generar definiciones concretas sobre temas determinados, por ejemplo: arte, arte abstracto, expresionismo, etc.
