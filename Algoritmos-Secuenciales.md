@@ -23,6 +23,9 @@ Es aquella en la que una acción (instrucción) sigue a la otra en el orden en e
 
 ![image](https://github.com/stiven1012/Media-T-cnica1/assets/101752284/73cf9d8d-94da-443d-a350-ed88c84e03be)
 
+![image](https://github.com/stiven1012/Media-T-cnica1/assets/101752284/07a443fc-c124-4606-8328-b79c0b876ac1)
+
+
 
 
 
